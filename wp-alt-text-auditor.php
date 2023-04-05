@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       WP Alt Text Auditor
  * Description:       Finds images with missing alt text and lets you fix them in bulk, with suggestions from file names and attached posts.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 5.9
  * Requires PHP:      7.4
  * Author:            Kazim Ali
@@ -12,7 +12,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WPATA_VERSION', '1.0.0' );
+define( 'WPATA_VERSION', '1.0.1' );
 
 require_once __DIR__ . '/includes/suggest.php';
 
