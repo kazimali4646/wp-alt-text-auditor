@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 - 2023-07-29
+
+- Include parent post title for extra context
+
 ## 1.0.1 - 2023-04-05
 
 - Tested with WordPress 6.2
