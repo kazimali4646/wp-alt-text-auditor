@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 - 2023-08-05
+
+- Skip unticked rows when saving
+
 ## 1.0.2 - 2023-07-29
 
 - Include parent post title for extra context
