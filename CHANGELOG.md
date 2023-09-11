@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4 - 2023-09-11
+
+- Tested with WordPress 6.3
+
 ## 1.0.3 - 2023-08-05
 
 - Skip unticked rows when saving
