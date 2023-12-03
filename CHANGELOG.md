@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.6 - 2023-12-03
+
+- Tested with WordPress 6.4
+
 ## 1.0.5 - 2023-11-27
 
 - Strip -scaled and size suffixes from file names
