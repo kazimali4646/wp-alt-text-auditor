@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7 - 2024-05-08
+
+- Tested with WordPress 6.5
+
 ## 1.0.6 - 2023-12-03
 
 - Tested with WordPress 6.4
