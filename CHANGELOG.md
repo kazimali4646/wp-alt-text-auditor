@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.9 - 2024-07-19
+
+- Tested with WordPress 6.6
+
 ## 1.0.8 - 2024-06-30
 
 - Cap suggestions at 125 characters
