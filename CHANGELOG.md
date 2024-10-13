@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 - 2024-10-13
+
+- Add missing count badge to the Media menu
+
 ## 1.0.9 - 2024-07-19
 
 - Tested with WordPress 6.6
