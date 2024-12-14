@@ -24,7 +24,7 @@ Purely decorative images (dividers, backgrounds) should keep an empty alt. Untic
 ## Requirements
 
 - Requires: WordPress 5.9+, PHP 7.4+
-- Tested up to: WordPress 6.6
+- Tested up to: WordPress 6.7
 
 ## License
 
